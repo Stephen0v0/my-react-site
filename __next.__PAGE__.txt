@@ -1,5 +1,10 @@
 1:"$Sreact.fragment"
-2:I[7441,["/my-react-site/_next/static/chunks/1bbjgdr7y1rrs.js"],"OutletBoundary"]
-3:"$Sreact.suspense"
-0:{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"min-h-screen p-10","children":[["$","h1",null,{"className":"text-3xl font-bold mb-4","children":"我的个人博客"}],["$","p",null,{"className":"text-gray-600","children":"基于 Next.js 16 + Tailwind CSS 静态部署至 GitHub Pages"}],["$","div",null,{"className":"mt-8","children":[["$","h2",null,{"className":"text-xl font-semibold","children":"文章列表"}],["$","ul",null,{"className":"mt-2 space-y-2","children":[["$","li",null,{"children":"第一篇博客文章"}],["$","li",null,{"children":"Next.js 静态部署完整教程"}]]}]]}]]}],null,["$","$L2",null,{"children":["$","$3",null,{"name":"Next.MetadataOutlet","children":"$@4"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"WNYpuDME01lxCyimgKBTj"}
-4:null
+2:I[99684,["/my-react-site/_next/static/chunks/3txjxdisa7lj6.js","/my-react-site/_next/static/chunks/1bbjgdr7y1rrs.js"],"ClientPageRoot"]
+3:I[93881,["/my-react-site/_next/static/chunks/3txjxdisa7lj6.js","/my-react-site/_next/static/chunks/1bbjgdr7y1rrs.js","/my-react-site/_next/static/chunks/25_-83v1nv4ck.js"],"default"]
+6:I[7441,["/my-react-site/_next/static/chunks/3txjxdisa7lj6.js","/my-react-site/_next/static/chunks/1bbjgdr7y1rrs.js"],"OutletBoundary"]
+7:"$Sreact.suspense"
+:HL["/my-react-site/_next/static/chunks/1e0n14egb9bme.css","style"]
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","link","0",{"rel":"stylesheet","href":"/my-react-site/_next/static/chunks/1e0n14egb9bme.css","precedence":"next"}],["$","script","script-0",{"src":"/my-react-site/_next/static/chunks/25_-83v1nv4ck.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"pCoaYPLgbk92K9I8Rtq1Y"}
+4:{}
+5:"$0:rsc:props:children:0:props:serverProvidedParams:params"
+8:null
